@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://humaistaj.github.io/sitemap.xml
